@@ -100,14 +100,7 @@ Detailed quantitative and qualitative results are discussed in the research pape
 - **Conference:** 8th International Conference on Recent Trends in Advanced Computing (ICRTAC’25)  
 - **Publication:** To be published
 
----
 
-## 📬 Contact
-
-**Sankalp Sharma**  
-📧 Email: sankalp.sharma2005@gmail.com  
-🔗 GitHub: https://github.com/SankalpSharma2005  
-🔗 LinkedIn: https://www.linkedin.com/in/sankalp-sharma-9283b0312  
 
 
 
